@@ -1,0 +1,7 @@
+npm create vite@latest .
+
+npm install tailwindcss @tailwindcss/vite 
+
+npm i react-router-dom lucide-react react-hot-toast 
+
+npm install @reduxjs/toolkit react-redux

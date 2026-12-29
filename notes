@@ -1,0 +1,10 @@
+npm init -y
+
+npm i express 
+
+JWT 
+JSON Web Token, a compact, self-contained url token 
+STRUCTURE OF JWT 
+---- header
+---- Payload 
+---- Signature
