@@ -1,6 +1,6 @@
 import { use } from "react";
 import User from "../models/userModel.js";
-import HandleError from "../helper/HandleError.js";
+import HandleError from "../helper/handleError.js";
 import { sendToken } from "../helper/jwtToken.js";
 import { sendEmail } from "../helper/sendEmail.js";
 import crypto from "crypto";
