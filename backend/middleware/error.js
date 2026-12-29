@@ -1,5 +1,5 @@
 // middleware/errorHandler.js
-import HandleError from "../helper/HandleError.js";
+import HandleError from "../helper/handleError.js";
 
 export default (err, req, res, next) => {
   err.statusCode = err.statusCode || 500;
